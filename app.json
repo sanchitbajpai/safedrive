@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "SafeDrive",
+    "slug": "safedrive",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMotionUsageDescription": "SafeDrive uses motion sensors during a drive to detect risky driving behavior."
+      }
+    },
+    "android": {
+      "package": "com.student.safedrive",
+      "permissions": []
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
